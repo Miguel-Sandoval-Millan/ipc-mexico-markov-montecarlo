@@ -38,7 +38,8 @@ ipc-mexico-markov-montecarlo/
 1. **Clona el repositorio** en tu máquina local y accede al directorio:
 
    ```bash
-   git clone [https://github.com/Miguel-Sandoval-Millan/ipc-mexico-markov-montecarlo.git](https://github.com/Miguel-Sandoval-Millan/ipc-mexico-markov-montecarlo.git)
+   git clone https://github.com/Miguel-Sandoval-Millan/ipc-mexico-markov-montecarlo.git
+   cd ipc-mexico-markov-montecarlo
    ```
 2. **Crea un entorno virtual** (recomendado) e instala las dependencias
 
