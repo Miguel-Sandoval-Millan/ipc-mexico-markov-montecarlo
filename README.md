@@ -64,7 +64,5 @@ ipc-mexico-markov-montecarlo/
 * **Matriz de Transición y Eficiencia de Mercado:** Las probabilidades de transición empíricas oscilaron entre $0.295$ y $0.366$ (cercanas a la distribución uniforme $1/3$), aportando evidencia empírica consistente con la forma débil de eficiencia del mercado mexicano.
 * **Validación Out-of-Sample:** En la evaluación sobre el día oculto de prueba, la proyección Monte Carlo estimó un cierre de **66,983.87 pts** frente al valor observado de **67,954.55 pts**, alcanzando un **error porcentual absoluto de 1.43%**.
 
-## 👥 Autoría
-
-Proyecto cuantitativo desarrollado en colaboración académica por **Miguel Sandoval Millán, Adair Chávez Servín, Miguel Ángel Chávez Arreola y Aldo Hernández Pérez** (Licenciatura en Actuaría y Ciencia de Datos).
-```[cite: 38]
+## 👥 Autor
+**Miguel Sandoval Millán** — Estudiante de Actuaría y Ciencia de Datos.
