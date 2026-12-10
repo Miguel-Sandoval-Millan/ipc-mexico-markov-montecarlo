@@ -23,7 +23,7 @@ ipc-mexico-markov-montecarlo/
 ├── data/
 │   └── IPC_MEXICO.csv                       # Serie histórica diaria del S&P/BMV IPC (^MXX)
 └── src/
-    └── modelo_ipc_markov_montecarlo.py      # Código fuente modularizado y comentado
+    └── modelo_ipc_markov_montecarlo.ipynb      # Código fuente modularizado y comentado
 ```
 
 
@@ -39,7 +39,6 @@ ipc-mexico-markov-montecarlo/
 
    ```bash
    git clone [https://github.com/Miguel-Sandoval-Millan/ipc-mexico-markov-montecarlo.git](https://github.com/Miguel-Sandoval-Millan/ipc-mexico-markov-montecarlo.git)
-   cd ipc-mexico-markov-montecarlo
    ```
 2. **Crea un entorno virtual (recomendado) e instala las dependencias
 
@@ -49,10 +48,10 @@ ipc-mexico-markov-montecarlo/
    pip install -r requirements.txt
 
     ```
-4. **Ejecuta el modelo principal
+3. **Ejecuta el modelo principal
 
    ```bash
-   python src/modelo_ipc_markov_montecarlo.ipynb
+   jupyter notebook src/modelo_ipc_markov_montecarlo.ipynb
    ```
 
 ## 📊 Principales Resultados y Hallazgos
