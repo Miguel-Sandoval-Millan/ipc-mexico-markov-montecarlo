@@ -40,7 +40,7 @@ ipc-mexico-markov-montecarlo/
    ```bash
    git clone [https://github.com/Miguel-Sandoval-Millan/ipc-mexico-markov-montecarlo.git](https://github.com/Miguel-Sandoval-Millan/ipc-mexico-markov-montecarlo.git)
    ```
-2. **Crea un entorno virtual (recomendado) e instala las dependencias
+2. **Crea un entorno virtual** (recomendado) e instala las dependencias
 
    ```bash
    python -m venv venv
@@ -48,7 +48,7 @@ ipc-mexico-markov-montecarlo/
    pip install -r requirements.txt
 
     ```
-3. **Ejecuta el modelo principal
+3. **Ejecuta el modelo principal**
 
    ```bash
    jupyter notebook src/modelo_ipc_markov_montecarlo.ipynb
